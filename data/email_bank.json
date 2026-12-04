@@ -1,23 +1,6 @@
 [
   {
-    "id": "53b0f46a",
-    "category": "fake_links",
-    "is_phish": true,
-    "brand": "Contoso Cloud",
-    "from": "support@contoso-cloud.example.invalid",
-    "subject": "Action needed: Contoso Cloud",
-    "body": "Your Contoso Cloud statement is ready. View it here: http://contoso-cloud-secure.example.invalid/login",
-    "cues": [
-      "login link on unrelated domain",
-      "link text says one domain but points to another",
-      "raw IP/odd URL",
-      "misspelled domain"
-    ],
-    "premise_alignment": 1,
-    "difficulty": 1
-  },
-  {
-    "id": "43074079",
+    "id": "79562e9a",
     "category": "fake_links",
     "is_phish": true,
     "brand": "Fabrikam Payroll",
@@ -26,80 +9,49 @@
     "body": "Your Fabrikam Payroll statement is ready. View it here: http://fabrikam-payroll-secure.example.invalid/login",
     "cues": [
       "link text says one domain but points to another",
-      "raw IP/odd URL",
-      "login link on unrelated domain",
-      "misspelled domain"
-    ],
-    "premise_alignment": 2,
-    "difficulty": 2
-  },
-  {
-    "id": "f95abe43",
-    "category": "fake_links",
-    "is_phish": true,
-    "brand": "Fabrikam Payroll",
-    "from": "support@fabrikam-payroll.example.invalid",
-    "subject": "Action needed: Fabrikam Payroll",
-    "body": "Your Fabrikam Payroll statement is ready. View it here: http://fabrikam-payroll-secure.example.invalid/login",
-    "cues": [
-      "raw IP/odd URL",
-      "login link on unrelated domain",
       "misspelled domain",
-      "link text says one domain but points to another"
-    ],
-    "premise_alignment": 2,
-    "difficulty": 2
-  },
-  {
-    "id": "1b5ae5dd",
-    "category": "fake_links",
-    "is_phish": true,
-    "brand": "Northwind Bank",
-    "from": "support@northwind-bank.example.invalid",
-    "subject": "Action needed: Northwind Bank",
-    "body": "Your Northwind Bank statement is ready. View it here: http://northwind-bank-secure.example.invalid/login",
-    "cues": [
       "raw IP/odd URL",
-      "link text says one domain but points to another",
-      "misspelled domain"
-    ],
-    "premise_alignment": 3,
-    "difficulty": 2
-  },
-  {
-    "id": "595a4c13",
-    "category": "fake_links",
-    "is_phish": true,
-    "brand": "Northwind Bank",
-    "from": "support@northwind-bank.example.invalid",
-    "subject": "Action needed: Northwind Bank",
-    "body": "Your Northwind Bank statement is ready. View it here: http://northwind-bank-secure.example.invalid/login",
-    "cues": [
-      "login link on unrelated domain",
-      "raw IP/odd URL",
-      "misspelled domain"
-    ],
-    "premise_alignment": 3,
-    "difficulty": 2
-  },
-  {
-    "id": "16db35d5",
-    "category": "fake_links",
-    "is_phish": true,
-    "brand": "Tailspin Shipping",
-    "from": "support@tailspin-shipping.example.invalid",
-    "subject": "Action needed: Tailspin Shipping",
-    "body": "Your Tailspin Shipping statement is ready. View it here: http://tailspin-shipping-secure.example.invalid/login",
-    "cues": [
-      "misspelled domain",
-      "link text says one domain but points to another",
       "login link on unrelated domain"
     ],
     "premise_alignment": 2,
     "difficulty": 2
   },
   {
-    "id": "a34884f7",
+    "id": "ba51f2ab",
+    "category": "fake_links",
+    "is_phish": true,
+    "brand": "Tailspin Shipping",
+    "from": "support@tailspin-shipping.example.invalid",
+    "subject": "Action needed: Tailspin Shipping",
+    "body": "Your Tailspin Shipping statement is ready. View it here: http://tailspin-shipping-secure.example.invalid/login",
+    "cues": [
+      "misspelled domain",
+      "link text says one domain but points to another",
+      "login link on unrelated domain",
+      "raw IP/odd URL"
+    ],
+    "premise_alignment": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "92908377",
+    "category": "fake_links",
+    "is_phish": true,
+    "brand": "Fabrikam Payroll",
+    "from": "support@fabrikam-payroll.example.invalid",
+    "subject": "Action needed: Fabrikam Payroll",
+    "body": "Your Fabrikam Payroll statement is ready. View it here: http://fabrikam-payroll-secure.example.invalid/login",
+    "cues": [
+      "link text says one domain but points to another",
+      "misspelled domain",
+      "raw IP/odd URL",
+      "login link on unrelated domain"
+    ],
+    "premise_alignment": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "f7fcd3ef",
     "category": "fake_links",
     "is_phish": true,
     "brand": "Northwind Bank",
@@ -108,13 +60,30 @@
     "body": "Your Northwind Bank statement is ready. View it here: http://northwind-bank-secure.example.invalid/login",
     "cues": [
       "link text says one domain but points to another",
+      "login link on unrelated domain",
       "misspelled domain"
     ],
-    "premise_alignment": 3,
-    "difficulty": 3
+    "premise_alignment": 2,
+    "difficulty": 2
   },
   {
-    "id": "29a291ff",
+    "id": "236157aa",
+    "category": "fake_links",
+    "is_phish": true,
+    "brand": "Fabrikam Payroll",
+    "from": "support@fabrikam-payroll.example.invalid",
+    "subject": "Action needed: Fabrikam Payroll",
+    "body": "Your Fabrikam Payroll statement is ready. View it here: http://fabrikam-payroll-secure.example.invalid/login",
+    "cues": [
+      "misspelled domain",
+      "raw IP/odd URL",
+      "login link on unrelated domain"
+    ],
+    "premise_alignment": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "020c5d55",
     "category": "fake_links",
     "is_phish": true,
     "brand": "Northwind Bank",
@@ -123,13 +92,44 @@
     "body": "Your Northwind Bank statement is ready. View it here: http://northwind-bank-secure.example.invalid/login",
     "cues": [
       "login link on unrelated domain",
+      "raw IP/odd URL",
+      "misspelled domain"
+    ],
+    "premise_alignment": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "8e52f984",
+    "category": "fake_links",
+    "is_phish": true,
+    "brand": "Fabrikam Payroll",
+    "from": "support@fabrikam-payroll.example.invalid",
+    "subject": "Action needed: Fabrikam Payroll",
+    "body": "Your Fabrikam Payroll statement is ready. View it here: http://fabrikam-payroll-secure.example.invalid/login",
+    "cues": [
+      "raw IP/odd URL",
+      "login link on unrelated domain"
+    ],
+    "premise_alignment": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "9de5d268",
+    "category": "fake_links",
+    "is_phish": true,
+    "brand": "Fabrikam Payroll",
+    "from": "support@fabrikam-payroll.example.invalid",
+    "subject": "Action needed: Fabrikam Payroll",
+    "body": "Your Fabrikam Payroll statement is ready. View it here: http://fabrikam-payroll-secure.example.invalid/login",
+    "cues": [
+      "raw IP/odd URL",
       "link text says one domain but points to another"
     ],
     "premise_alignment": 3,
     "difficulty": 3
   },
   {
-    "id": "c5f141d2",
+    "id": "167ffa9f",
     "category": "fake_links",
     "is_phish": true,
     "brand": "Tailspin Shipping",
@@ -137,14 +137,42 @@
     "subject": "Action needed: Tailspin Shipping",
     "body": "Your Tailspin Shipping statement is ready. View it here: http://tailspin-shipping-secure.example.invalid/login",
     "cues": [
-      "link text says one domain but points to another",
-      "misspelled domain"
+      "misspelled domain",
+      "link text says one domain but points to another"
     ],
-    "premise_alignment": 2,
-    "difficulty": 2
+    "premise_alignment": 4,
+    "difficulty": 4
   },
   {
-    "id": "5c06fd8f",
+    "id": "8d0b35e4",
+    "category": "fake_links",
+    "is_phish": true,
+    "brand": "Fabrikam Payroll",
+    "from": "support@fabrikam-payroll.example.invalid",
+    "subject": "Action needed: Fabrikam Payroll",
+    "body": "Your Fabrikam Payroll statement is ready. View it here: http://fabrikam-payroll-secure.example.invalid/login",
+    "cues": [
+      "misspelled domain"
+    ],
+    "premise_alignment": 5,
+    "difficulty": 4
+  },
+  {
+    "id": "55ba84f5",
+    "category": "fake_links",
+    "is_phish": true,
+    "brand": "Fabrikam Payroll",
+    "from": "support@fabrikam-payroll.example.invalid",
+    "subject": "Action needed: Fabrikam Payroll",
+    "body": "Your Fabrikam Payroll statement is ready. View it here: http://fabrikam-payroll-secure.example.invalid/login",
+    "cues": [
+      "raw IP/odd URL"
+    ],
+    "premise_alignment": 3,
+    "difficulty": 4
+  },
+  {
+    "id": "cc4b898f",
     "category": "fake_links",
     "is_phish": true,
     "brand": "Northwind Bank",
@@ -152,41 +180,13 @@
     "subject": "Action needed: Northwind Bank",
     "body": "Your Northwind Bank statement is ready. View it here: http://northwind-bank-secure.example.invalid/login",
     "cues": [
-      "misspelled domain"
-    ],
-    "premise_alignment": 3,
-    "difficulty": 4
-  },
-  {
-    "id": "d8bac4f8",
-    "category": "fake_links",
-    "is_phish": true,
-    "brand": "Tailspin Shipping",
-    "from": "support@tailspin-shipping.example.invalid",
-    "subject": "Action needed: Tailspin Shipping",
-    "body": "Your Tailspin Shipping statement is ready. View it here: http://tailspin-shipping-secure.example.invalid/login",
-    "cues": [
-      "raw IP/odd URL"
-    ],
-    "premise_alignment": 5,
-    "difficulty": 4
-  },
-  {
-    "id": "c97d42de",
-    "category": "fake_links",
-    "is_phish": true,
-    "brand": "Contoso Cloud",
-    "from": "support@contoso-cloud.example.invalid",
-    "subject": "Action needed: Contoso Cloud",
-    "body": "Your Contoso Cloud statement is ready. View it here: http://contoso-cloud-secure.example.invalid/login",
-    "cues": [
-      "raw IP/odd URL"
+      "link text says one domain but points to another"
     ],
     "premise_alignment": 4,
     "difficulty": 4
   },
   {
-    "id": "1c3017eb",
+    "id": "c69d18ed",
     "category": "fake_links",
     "is_phish": true,
     "brand": "Fabrikam Payroll",
@@ -198,7 +198,7 @@
     "difficulty": 5
   },
   {
-    "id": "71d42a23",
+    "id": "4cf5773b",
     "category": "fake_links",
     "is_phish": true,
     "brand": "Tailspin Shipping",
@@ -210,7 +210,7 @@
     "difficulty": 5
   },
   {
-    "id": "84c3ea9d",
+    "id": "c6d9ee25",
     "category": "fake_links",
     "is_phish": true,
     "brand": "Northwind Bank",
@@ -222,106 +222,74 @@
     "difficulty": 5
   },
   {
-    "id": "8841118a",
+    "id": "b584f2b1",
     "category": "urgent_tone",
     "is_phish": true,
-    "brand": "Tailspin Shipping",
-    "from": "support@tailspin-shipping.example.invalid",
-    "subject": "Action needed: Tailspin Shipping",
-    "body": "Your Tailspin Shipping account will be CLOSED in 24 hours unless you confirm your details immediately.",
+    "brand": "Northwind Bank",
+    "from": "support@northwind-bank.example.invalid",
+    "subject": "Action needed: Northwind Bank",
+    "body": "Your Northwind Bank account will be CLOSED in 24 hours unless you confirm your details immediately.",
     "cues": [
-      "ALL CAPS warning",
-      "pressure to act now",
       "threatens account closure",
-      "short deadline"
+      "short deadline",
+      "ALL CAPS warning",
+      "pressure to act now"
     ],
     "premise_alignment": 1,
     "difficulty": 1
   },
   {
-    "id": "075b14c0",
+    "id": "a78163ce",
     "category": "urgent_tone",
     "is_phish": true,
-    "brand": "Tailspin Shipping",
-    "from": "support@tailspin-shipping.example.invalid",
-    "subject": "Action needed: Tailspin Shipping",
-    "body": "Your Tailspin Shipping account will be CLOSED in 24 hours unless you confirm your details immediately.",
+    "brand": "Fabrikam Payroll",
+    "from": "support@fabrikam-payroll.example.invalid",
+    "subject": "Action needed: Fabrikam Payroll",
+    "body": "Your Fabrikam Payroll account will be CLOSED in 24 hours unless you confirm your details immediately.",
     "cues": [
-      "ALL CAPS warning",
+      "short deadline",
+      "pressure to act now",
+      "threatens account closure",
+      "ALL CAPS warning"
+    ],
+    "premise_alignment": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "cb76d65a",
+    "category": "urgent_tone",
+    "is_phish": true,
+    "brand": "Contoso Cloud",
+    "from": "support@contoso-cloud.example.invalid",
+    "subject": "Action needed: Contoso Cloud",
+    "body": "Your Contoso Cloud account will be CLOSED in 24 hours unless you confirm your details immediately.",
+    "cues": [
       "short deadline",
       "threatens account closure",
+      "ALL CAPS warning",
       "pressure to act now"
     ],
     "premise_alignment": 2,
     "difficulty": 2
   },
   {
-    "id": "bfe22248",
+    "id": "0089c8a8",
     "category": "urgent_tone",
     "is_phish": true,
-    "brand": "Tailspin Shipping",
-    "from": "support@tailspin-shipping.example.invalid",
-    "subject": "Action needed: Tailspin Shipping",
-    "body": "Your Tailspin Shipping account will be CLOSED in 24 hours unless you confirm your details immediately.",
+    "brand": "Fabrikam Payroll",
+    "from": "support@fabrikam-payroll.example.invalid",
+    "subject": "Action needed: Fabrikam Payroll",
+    "body": "Your Fabrikam Payroll account will be CLOSED in 24 hours unless you confirm your details immediately.",
     "cues": [
       "short deadline",
       "ALL CAPS warning",
-      "pressure to act now",
       "threatens account closure"
     ],
-    "premise_alignment": 2,
-    "difficulty": 2
-  },
-  {
-    "id": "d23f7dda",
-    "category": "urgent_tone",
-    "is_phish": true,
-    "brand": "Contoso Cloud",
-    "from": "support@contoso-cloud.example.invalid",
-    "subject": "Action needed: Contoso Cloud",
-    "body": "Your Contoso Cloud account will be CLOSED in 24 hours unless you confirm your details immediately.",
-    "cues": [
-      "threatens account closure",
-      "pressure to act now",
-      "ALL CAPS warning"
-    ],
     "premise_alignment": 3,
     "difficulty": 2
   },
   {
-    "id": "5faf5fac",
-    "category": "urgent_tone",
-    "is_phish": true,
-    "brand": "Contoso Cloud",
-    "from": "support@contoso-cloud.example.invalid",
-    "subject": "Action needed: Contoso Cloud",
-    "body": "Your Contoso Cloud account will be CLOSED in 24 hours unless you confirm your details immediately.",
-    "cues": [
-      "threatens account closure",
-      "ALL CAPS warning",
-      "short deadline"
-    ],
-    "premise_alignment": 2,
-    "difficulty": 2
-  },
-  {
-    "id": "b4bd4f88",
-    "category": "urgent_tone",
-    "is_phish": true,
-    "brand": "Northwind Bank",
-    "from": "support@northwind-bank.example.invalid",
-    "subject": "Action needed: Northwind Bank",
-    "body": "Your Northwind Bank account will be CLOSED in 24 hours unless you confirm your details immediately.",
-    "cues": [
-      "pressure to act now",
-      "ALL CAPS warning",
-      "short deadline"
-    ],
-    "premise_alignment": 3,
-    "difficulty": 2
-  },
-  {
-    "id": "3c804775",
+    "id": "9f3ef0db",
     "category": "urgent_tone",
     "is_phish": true,
     "brand": "Tailspin Shipping",
@@ -329,20 +297,52 @@
     "subject": "Action needed: Tailspin Shipping",
     "body": "Your Tailspin Shipping account will be CLOSED in 24 hours unless you confirm your details immediately.",
     "cues": [
+      "pressure to act now",
       "threatens account closure",
-      "short deadline"
+      "ALL CAPS warning"
     ],
-    "premise_alignment": 2,
+    "premise_alignment": 1,
     "difficulty": 2
   },
   {
-    "id": "36e9341f",
+    "id": "f54674e3",
     "category": "urgent_tone",
     "is_phish": true,
-    "brand": "Contoso Cloud",
-    "from": "support@contoso-cloud.example.invalid",
-    "subject": "Action needed: Contoso Cloud",
-    "body": "Your Contoso Cloud account will be CLOSED in 24 hours unless you confirm your details immediately.",
+    "brand": "Northwind Bank",
+    "from": "support@northwind-bank.example.invalid",
+    "subject": "Action needed: Northwind Bank",
+    "body": "Your Northwind Bank account will be CLOSED in 24 hours unless you confirm your details immediately.",
+    "cues": [
+      "ALL CAPS warning",
+      "pressure to act now",
+      "short deadline"
+    ],
+    "premise_alignment": 1,
+    "difficulty": 2
+  },
+  {
+    "id": "059ee5af",
+    "category": "urgent_tone",
+    "is_phish": true,
+    "brand": "Tailspin Shipping",
+    "from": "support@tailspin-shipping.example.invalid",
+    "subject": "Action needed: Tailspin Shipping",
+    "body": "Your Tailspin Shipping account will be CLOSED in 24 hours unless you confirm your details immediately.",
+    "cues": [
+      "pressure to act now",
+      "ALL CAPS warning"
+    ],
+    "premise_alignment": 4,
+    "difficulty": 4
+  },
+  {
+    "id": "f99079d6",
+    "category": "urgent_tone",
+    "is_phish": true,
+    "brand": "Fabrikam Payroll",
+    "from": "support@fabrikam-payroll.example.invalid",
+    "subject": "Action needed: Fabrikam Payroll",
+    "body": "Your Fabrikam Payroll account will be CLOSED in 24 hours unless you confirm your details immediately.",
     "cues": [
       "short deadline",
       "pressure to act now"
@@ -351,22 +351,7 @@
     "difficulty": 4
   },
   {
-    "id": "67ea7d34",
-    "category": "urgent_tone",
-    "is_phish": true,
-    "brand": "Tailspin Shipping",
-    "from": "support@tailspin-shipping.example.invalid",
-    "subject": "Action needed: Tailspin Shipping",
-    "body": "Your Tailspin Shipping account will be CLOSED in 24 hours unless you confirm your details immediately.",
-    "cues": [
-      "ALL CAPS warning",
-      "pressure to act now"
-    ],
-    "premise_alignment": 2,
-    "difficulty": 2
-  },
-  {
-    "id": "04d23a59",
+    "id": "44f0692b",
     "category": "urgent_tone",
     "is_phish": true,
     "brand": "Contoso Cloud",
@@ -374,13 +359,28 @@
     "subject": "Action needed: Contoso Cloud",
     "body": "Your Contoso Cloud account will be CLOSED in 24 hours unless you confirm your details immediately.",
     "cues": [
+      "ALL CAPS warning",
+      "threatens account closure"
+    ],
+    "premise_alignment": 4,
+    "difficulty": 4
+  },
+  {
+    "id": "2a9d6484",
+    "category": "urgent_tone",
+    "is_phish": true,
+    "brand": "Tailspin Shipping",
+    "from": "support@tailspin-shipping.example.invalid",
+    "subject": "Action needed: Tailspin Shipping",
+    "body": "Your Tailspin Shipping account will be CLOSED in 24 hours unless you confirm your details immediately.",
+    "cues": [
       "ALL CAPS warning"
     ],
     "premise_alignment": 4,
     "difficulty": 4
   },
   {
-    "id": "d7a38a52",
+    "id": "c51f0243",
     "category": "urgent_tone",
     "is_phish": true,
     "brand": "Northwind Bank",
@@ -388,27 +388,27 @@
     "subject": "Action needed: Northwind Bank",
     "body": "Your Northwind Bank account will be CLOSED in 24 hours unless you confirm your details immediately.",
     "cues": [
-      "ALL CAPS warning"
+      "threatens account closure"
     ],
     "premise_alignment": 4,
     "difficulty": 4
   },
   {
-    "id": "ec2deada",
+    "id": "68fd3c93",
     "category": "urgent_tone",
     "is_phish": true,
-    "brand": "Fabrikam Payroll",
-    "from": "support@fabrikam-payroll.example.invalid",
-    "subject": "Action needed: Fabrikam Payroll",
-    "body": "Your Fabrikam Payroll account will be CLOSED in 24 hours unless you confirm your details immediately.",
+    "brand": "Tailspin Shipping",
+    "from": "support@tailspin-shipping.example.invalid",
+    "subject": "Action needed: Tailspin Shipping",
+    "body": "Your Tailspin Shipping account will be CLOSED in 24 hours unless you confirm your details immediately.",
     "cues": [
-      "ALL CAPS warning"
+      "pressure to act now"
     ],
     "premise_alignment": 3,
     "difficulty": 4
   },
   {
-    "id": "2b4df8d1",
+    "id": "992bad94",
     "category": "urgent_tone",
     "is_phish": true,
     "brand": "Tailspin Shipping",
@@ -416,23 +416,11 @@
     "subject": "Action needed: Tailspin Shipping",
     "body": "Your Tailspin Shipping account will be CLOSED in 24 hours unless you confirm your details immediately.",
     "cues": [],
-    "premise_alignment": 5,
-    "difficulty": 5
-  },
-  {
-    "id": "69ffa3f5",
-    "category": "urgent_tone",
-    "is_phish": true,
-    "brand": "Northwind Bank",
-    "from": "support@northwind-bank.example.invalid",
-    "subject": "Action needed: Northwind Bank",
-    "body": "Your Northwind Bank account will be CLOSED in 24 hours unless you confirm your details immediately.",
-    "cues": [],
     "premise_alignment": 4,
     "difficulty": 4
   },
   {
-    "id": "9bec5236",
+    "id": "924cf6c1",
     "category": "urgent_tone",
     "is_phish": true,
     "brand": "Fabrikam Payroll",
@@ -440,45 +428,23 @@
     "subject": "Action needed: Fabrikam Payroll",
     "body": "Your Fabrikam Payroll account will be CLOSED in 24 hours unless you confirm your details immediately.",
     "cues": [],
-    "premise_alignment": 5,
-    "difficulty": 5
+    "premise_alignment": 4,
+    "difficulty": 4
   },
   {
-    "id": "7f909492",
-    "category": "spoofed_sender",
+    "id": "99bec297",
+    "category": "urgent_tone",
     "is_phish": true,
     "brand": "Contoso Cloud",
     "from": "support@contoso-cloud.example.invalid",
     "subject": "Action needed: Contoso Cloud",
-    "body": "Hello, this is Contoso Cloud support. Please review the policy update and reply with your employee ID.",
-    "cues": [
-      "display name does not match address",
-      "free-mail address for a company",
-      "generic greeting",
-      "lookalike domain"
-    ],
-    "premise_alignment": 2,
-    "difficulty": 2
+    "body": "Your Contoso Cloud account will be CLOSED in 24 hours unless you confirm your details immediately.",
+    "cues": [],
+    "premise_alignment": 4,
+    "difficulty": 4
   },
   {
-    "id": "04f02982",
-    "category": "spoofed_sender",
-    "is_phish": true,
-    "brand": "Fabrikam Payroll",
-    "from": "support@fabrikam-payroll.example.invalid",
-    "subject": "Action needed: Fabrikam Payroll",
-    "body": "Hello, this is Fabrikam Payroll support. Please review the policy update and reply with your employee ID.",
-    "cues": [
-      "free-mail address for a company",
-      "display name does not match address",
-      "lookalike domain",
-      "generic greeting"
-    ],
-    "premise_alignment": 2,
-    "difficulty": 2
-  },
-  {
-    "id": "5ef90294",
+    "id": "f83b1375",
     "category": "spoofed_sender",
     "is_phish": true,
     "brand": "Northwind Bank",
@@ -488,6 +454,23 @@
     "cues": [
       "generic greeting",
       "display name does not match address",
+      "lookalike domain",
+      "free-mail address for a company"
+    ],
+    "premise_alignment": 1,
+    "difficulty": 1
+  },
+  {
+    "id": "d0d46b57",
+    "category": "spoofed_sender",
+    "is_phish": true,
+    "brand": "Contoso Cloud",
+    "from": "support@contoso-cloud.example.invalid",
+    "subject": "Action needed: Contoso Cloud",
+    "body": "Hello, this is Contoso Cloud support. Please review the policy update and reply with your employee ID.",
+    "cues": [
+      "generic greeting",
+      "display name does not match address",
       "free-mail address for a company",
       "lookalike domain"
     ],
@@ -495,100 +478,7 @@
     "difficulty": 2
   },
   {
-    "id": "47dd2d84",
-    "category": "spoofed_sender",
-    "is_phish": true,
-    "brand": "Northwind Bank",
-    "from": "support@northwind-bank.example.invalid",
-    "subject": "Action needed: Northwind Bank",
-    "body": "Hello, this is Northwind Bank support. Please review the policy update and reply with your employee ID.",
-    "cues": [
-      "display name does not match address",
-      "free-mail address for a company",
-      "generic greeting"
-    ],
-    "premise_alignment": 3,
-    "difficulty": 2
-  },
-  {
-    "id": "11ddd844",
-    "category": "spoofed_sender",
-    "is_phish": true,
-    "brand": "Fabrikam Payroll",
-    "from": "support@fabrikam-payroll.example.invalid",
-    "subject": "Action needed: Fabrikam Payroll",
-    "body": "Hello, this is Fabrikam Payroll support. Please review the policy update and reply with your employee ID.",
-    "cues": [
-      "free-mail address for a company",
-      "generic greeting",
-      "lookalike domain"
-    ],
-    "premise_alignment": 3,
-    "difficulty": 2
-  },
-  {
-    "id": "a289c92f",
-    "category": "spoofed_sender",
-    "is_phish": true,
-    "brand": "Contoso Cloud",
-    "from": "support@contoso-cloud.example.invalid",
-    "subject": "Action needed: Contoso Cloud",
-    "body": "Hello, this is Contoso Cloud support. Please review the policy update and reply with your employee ID.",
-    "cues": [
-      "free-mail address for a company",
-      "lookalike domain",
-      "generic greeting"
-    ],
-    "premise_alignment": 3,
-    "difficulty": 2
-  },
-  {
-    "id": "4edc9700",
-    "category": "spoofed_sender",
-    "is_phish": true,
-    "brand": "Contoso Cloud",
-    "from": "support@contoso-cloud.example.invalid",
-    "subject": "Action needed: Contoso Cloud",
-    "body": "Hello, this is Contoso Cloud support. Please review the policy update and reply with your employee ID.",
-    "cues": [
-      "generic greeting",
-      "free-mail address for a company"
-    ],
-    "premise_alignment": 4,
-    "difficulty": 4
-  },
-  {
-    "id": "b4274a0b",
-    "category": "spoofed_sender",
-    "is_phish": true,
-    "brand": "Contoso Cloud",
-    "from": "support@contoso-cloud.example.invalid",
-    "subject": "Action needed: Contoso Cloud",
-    "body": "Hello, this is Contoso Cloud support. Please review the policy update and reply with your employee ID.",
-    "cues": [
-      "display name does not match address",
-      "lookalike domain"
-    ],
-    "premise_alignment": 3,
-    "difficulty": 3
-  },
-  {
-    "id": "c82fefd6",
-    "category": "spoofed_sender",
-    "is_phish": true,
-    "brand": "Contoso Cloud",
-    "from": "support@contoso-cloud.example.invalid",
-    "subject": "Action needed: Contoso Cloud",
-    "body": "Hello, this is Contoso Cloud support. Please review the policy update and reply with your employee ID.",
-    "cues": [
-      "display name does not match address",
-      "free-mail address for a company"
-    ],
-    "premise_alignment": 4,
-    "difficulty": 4
-  },
-  {
-    "id": "c787058b",
+    "id": "445b949e",
     "category": "spoofed_sender",
     "is_phish": true,
     "brand": "Tailspin Shipping",
@@ -596,13 +486,48 @@
     "subject": "Action needed: Tailspin Shipping",
     "body": "Hello, this is Tailspin Shipping support. Please review the policy update and reply with your employee ID.",
     "cues": [
+      "free-mail address for a company",
+      "lookalike domain",
+      "generic greeting",
       "display name does not match address"
     ],
-    "premise_alignment": 5,
-    "difficulty": 4
+    "premise_alignment": 2,
+    "difficulty": 2
   },
   {
-    "id": "6849db62",
+    "id": "5fcbce18",
+    "category": "spoofed_sender",
+    "is_phish": true,
+    "brand": "Northwind Bank",
+    "from": "support@northwind-bank.example.invalid",
+    "subject": "Action needed: Northwind Bank",
+    "body": "Hello, this is Northwind Bank support. Please review the policy update and reply with your employee ID.",
+    "cues": [
+      "free-mail address for a company",
+      "lookalike domain",
+      "generic greeting"
+    ],
+    "premise_alignment": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "bc7641a7",
+    "category": "spoofed_sender",
+    "is_phish": true,
+    "brand": "Tailspin Shipping",
+    "from": "support@tailspin-shipping.example.invalid",
+    "subject": "Action needed: Tailspin Shipping",
+    "body": "Hello, this is Tailspin Shipping support. Please review the policy update and reply with your employee ID.",
+    "cues": [
+      "lookalike domain",
+      "generic greeting",
+      "display name does not match address"
+    ],
+    "premise_alignment": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "a6d91976",
     "category": "spoofed_sender",
     "is_phish": true,
     "brand": "Contoso Cloud",
@@ -610,13 +535,88 @@
     "subject": "Action needed: Contoso Cloud",
     "body": "Hello, this is Contoso Cloud support. Please review the policy update and reply with your employee ID.",
     "cues": [
+      "generic greeting",
+      "free-mail address for a company",
+      "display name does not match address"
+    ],
+    "premise_alignment": 3,
+    "difficulty": 2
+  },
+  {
+    "id": "3aa0d9c1",
+    "category": "spoofed_sender",
+    "is_phish": true,
+    "brand": "Contoso Cloud",
+    "from": "support@contoso-cloud.example.invalid",
+    "subject": "Action needed: Contoso Cloud",
+    "body": "Hello, this is Contoso Cloud support. Please review the policy update and reply with your employee ID.",
+    "cues": [
+      "lookalike domain",
+      "free-mail address for a company"
+    ],
+    "premise_alignment": 3,
+    "difficulty": 3
+  },
+  {
+    "id": "486d0fd3",
+    "category": "spoofed_sender",
+    "is_phish": true,
+    "brand": "Tailspin Shipping",
+    "from": "support@tailspin-shipping.example.invalid",
+    "subject": "Action needed: Tailspin Shipping",
+    "body": "Hello, this is Tailspin Shipping support. Please review the policy update and reply with your employee ID.",
+    "cues": [
+      "lookalike domain",
+      "display name does not match address"
+    ],
+    "premise_alignment": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "3866af87",
+    "category": "spoofed_sender",
+    "is_phish": true,
+    "brand": "Northwind Bank",
+    "from": "support@northwind-bank.example.invalid",
+    "subject": "Action needed: Northwind Bank",
+    "body": "Hello, this is Northwind Bank support. Please review the policy update and reply with your employee ID.",
+    "cues": [
+      "display name does not match address",
       "generic greeting"
+    ],
+    "premise_alignment": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "35ab132b",
+    "category": "spoofed_sender",
+    "is_phish": true,
+    "brand": "Northwind Bank",
+    "from": "support@northwind-bank.example.invalid",
+    "subject": "Action needed: Northwind Bank",
+    "body": "Hello, this is Northwind Bank support. Please review the policy update and reply with your employee ID.",
+    "cues": [
+      "lookalike domain"
     ],
     "premise_alignment": 4,
     "difficulty": 4
   },
   {
-    "id": "ffc4df58",
+    "id": "899dc477",
+    "category": "spoofed_sender",
+    "is_phish": true,
+    "brand": "Northwind Bank",
+    "from": "support@northwind-bank.example.invalid",
+    "subject": "Action needed: Northwind Bank",
+    "body": "Hello, this is Northwind Bank support. Please review the policy update and reply with your employee ID.",
+    "cues": [
+      "generic greeting"
+    ],
+    "premise_alignment": 3,
+    "difficulty": 4
+  },
+  {
+    "id": "9193c78c",
     "category": "spoofed_sender",
     "is_phish": true,
     "brand": "Fabrikam Payroll",
@@ -624,13 +624,13 @@
     "subject": "Action needed: Fabrikam Payroll",
     "body": "Hello, this is Fabrikam Payroll support. Please review the policy update and reply with your employee ID.",
     "cues": [
-      "display name does not match address"
+      "lookalike domain"
     ],
-    "premise_alignment": 4,
+    "premise_alignment": 5,
     "difficulty": 4
   },
   {
-    "id": "73dbb117",
+    "id": "587f0d27",
     "category": "spoofed_sender",
     "is_phish": true,
     "brand": "Tailspin Shipping",
@@ -638,35 +638,95 @@
     "subject": "Action needed: Tailspin Shipping",
     "body": "Hello, this is Tailspin Shipping support. Please review the policy update and reply with your employee ID.",
     "cues": [],
-    "premise_alignment": 5,
-    "difficulty": 5
+    "premise_alignment": 4,
+    "difficulty": 4
   },
   {
-    "id": "06de10f3",
+    "id": "7236e97e",
     "category": "spoofed_sender",
     "is_phish": true,
-    "brand": "Northwind Bank",
-    "from": "support@northwind-bank.example.invalid",
-    "subject": "Action needed: Northwind Bank",
-    "body": "Hello, this is Northwind Bank support. Please review the policy update and reply with your employee ID.",
+    "brand": "Contoso Cloud",
+    "from": "support@contoso-cloud.example.invalid",
+    "subject": "Action needed: Contoso Cloud",
+    "body": "Hello, this is Contoso Cloud support. Please review the policy update and reply with your employee ID.",
     "cues": [],
     "premise_alignment": 5,
     "difficulty": 5
   },
   {
-    "id": "27f0c822",
+    "id": "69eb23b3",
     "category": "spoofed_sender",
     "is_phish": true,
-    "brand": "Northwind Bank",
-    "from": "support@northwind-bank.example.invalid",
-    "subject": "Action needed: Northwind Bank",
-    "body": "Hello, this is Northwind Bank support. Please review the policy update and reply with your employee ID.",
+    "brand": "Contoso Cloud",
+    "from": "support@contoso-cloud.example.invalid",
+    "subject": "Action needed: Contoso Cloud",
+    "body": "Hello, this is Contoso Cloud support. Please review the policy update and reply with your employee ID.",
     "cues": [],
     "premise_alignment": 5,
     "difficulty": 5
   },
   {
-    "id": "5fdfe81c",
+    "id": "fd13a971",
+    "category": "safe",
+    "is_phish": false,
+    "brand": "n/a",
+    "from": "colleague@company.example",
+    "subject": "Password policy reminder",
+    "body": "As announced last month, passwords rotate quarterly. Use the portal you normally use; no action needed via email.",
+    "cues": [],
+    "premise_alignment": 5,
+    "difficulty": 1
+  },
+  {
+    "id": "fe94c1a2",
+    "category": "safe",
+    "is_phish": false,
+    "brand": "n/a",
+    "from": "colleague@company.example",
+    "subject": "Team lunch Friday",
+    "body": "Hi all, we're getting lunch at noon Friday. Reply if you have dietary needs. - Dana",
+    "cues": [],
+    "premise_alignment": 4,
+    "difficulty": 3
+  },
+  {
+    "id": "061e591c",
+    "category": "safe",
+    "is_phish": false,
+    "brand": "n/a",
+    "from": "colleague@company.example",
+    "subject": "Q4 planning notes",
+    "body": "Notes from today's planning meeting are in the shared drive. Let me know if I missed anything.",
+    "cues": [],
+    "premise_alignment": 5,
+    "difficulty": 2
+  },
+  {
+    "id": "e383010f",
+    "category": "safe",
+    "is_phish": false,
+    "brand": "n/a",
+    "from": "colleague@company.example",
+    "subject": "Q4 planning notes",
+    "body": "Notes from today's planning meeting are in the shared drive. Let me know if I missed anything.",
+    "cues": [],
+    "premise_alignment": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "aa41365e",
+    "category": "safe",
+    "is_phish": false,
+    "brand": "n/a",
+    "from": "colleague@company.example",
+    "subject": "Password policy reminder",
+    "body": "As announced last month, passwords rotate quarterly. Use the portal you normally use; no action needed via email.",
+    "cues": [],
+    "premise_alignment": 2,
+    "difficulty": 5
+  },
+  {
+    "id": "25daa2d3",
     "category": "safe",
     "is_phish": false,
     "brand": "n/a",
@@ -675,46 +735,82 @@
     "body": "Notes from today's planning meeting are in the shared drive. Let me know if I missed anything.",
     "cues": [],
     "premise_alignment": 4,
-    "difficulty": 3
+    "difficulty": 1
   },
   {
-    "id": "863a0c44",
+    "id": "3a73ab43",
+    "category": "safe",
+    "is_phish": false,
+    "brand": "n/a",
+    "from": "colleague@company.example",
+    "subject": "Team lunch Friday",
+    "body": "Hi all, we're getting lunch at noon Friday. Reply if you have dietary needs. - Dana",
+    "cues": [],
+    "premise_alignment": 2,
+    "difficulty": 1
+  },
+  {
+    "id": "6c46d4b8",
+    "category": "safe",
+    "is_phish": false,
+    "brand": "n/a",
+    "from": "colleague@company.example",
+    "subject": "Team lunch Friday",
+    "body": "Hi all, we're getting lunch at noon Friday. Reply if you have dietary needs. - Dana",
+    "cues": [],
+    "premise_alignment": 5,
+    "difficulty": 4
+  },
+  {
+    "id": "1ddd6ec0",
+    "category": "safe",
+    "is_phish": false,
+    "brand": "n/a",
+    "from": "colleague@company.example",
+    "subject": "Team lunch Friday",
+    "body": "Hi all, we're getting lunch at noon Friday. Reply if you have dietary needs. - Dana",
+    "cues": [],
+    "premise_alignment": 2,
+    "difficulty": 2
+  },
+  {
+    "id": "53ee9d20",
     "category": "safe",
     "is_phish": false,
     "brand": "n/a",
     "from": "colleague@company.example",
     "subject": "Password policy reminder",
     "body": "As announced last month, passwords rotate quarterly. Use the portal you normally use; no action needed via email.",
+    "cues": [],
+    "premise_alignment": 4,
+    "difficulty": 4
+  },
+  {
+    "id": "60851691",
+    "category": "safe",
+    "is_phish": false,
+    "brand": "n/a",
+    "from": "colleague@company.example",
+    "subject": "Q4 planning notes",
+    "body": "Notes from today's planning meeting are in the shared drive. Let me know if I missed anything.",
+    "cues": [],
+    "premise_alignment": 3,
+    "difficulty": 1
+  },
+  {
+    "id": "45ef13ed",
+    "category": "safe",
+    "is_phish": false,
+    "brand": "n/a",
+    "from": "colleague@company.example",
+    "subject": "Q4 planning notes",
+    "body": "Notes from today's planning meeting are in the shared drive. Let me know if I missed anything.",
     "cues": [],
     "premise_alignment": 2,
     "difficulty": 4
   },
   {
-    "id": "6cba69d4",
-    "category": "safe",
-    "is_phish": false,
-    "brand": "n/a",
-    "from": "colleague@company.example",
-    "subject": "Password policy reminder",
-    "body": "As announced last month, passwords rotate quarterly. Use the portal you normally use; no action needed via email.",
-    "cues": [],
-    "premise_alignment": 5,
-    "difficulty": 3
-  },
-  {
-    "id": "253788ad",
-    "category": "safe",
-    "is_phish": false,
-    "brand": "n/a",
-    "from": "colleague@company.example",
-    "subject": "Team lunch Friday",
-    "body": "Hi all, we're getting lunch at noon Friday. Reply if you have dietary needs. - Dana",
-    "cues": [],
-    "premise_alignment": 3,
-    "difficulty": 4
-  },
-  {
-    "id": "08a81c2e",
+    "id": "d82ddde9",
     "category": "safe",
     "is_phish": false,
     "brand": "n/a",
@@ -723,10 +819,10 @@
     "body": "Hi all, we're getting lunch at noon Friday. Reply if you have dietary needs. - Dana",
     "cues": [],
     "premise_alignment": 4,
-    "difficulty": 2
+    "difficulty": 1
   },
   {
-    "id": "8f4777cd",
+    "id": "7e27ce97",
     "category": "safe",
     "is_phish": false,
     "brand": "n/a",
@@ -734,113 +830,17 @@
     "subject": "Team lunch Friday",
     "body": "Hi all, we're getting lunch at noon Friday. Reply if you have dietary needs. - Dana",
     "cues": [],
-    "premise_alignment": 5,
+    "premise_alignment": 2,
     "difficulty": 5
   },
   {
-    "id": "075e4368",
-    "category": "safe",
-    "is_phish": false,
-    "brand": "n/a",
-    "from": "colleague@company.example",
-    "subject": "Q4 planning notes",
-    "body": "Notes from today's planning meeting are in the shared drive. Let me know if I missed anything.",
-    "cues": [],
-    "premise_alignment": 4,
-    "difficulty": 1
-  },
-  {
-    "id": "218552b2",
+    "id": "c3a209b5",
     "category": "safe",
     "is_phish": false,
     "brand": "n/a",
     "from": "colleague@company.example",
     "subject": "Team lunch Friday",
     "body": "Hi all, we're getting lunch at noon Friday. Reply if you have dietary needs. - Dana",
-    "cues": [],
-    "premise_alignment": 3,
-    "difficulty": 2
-  },
-  {
-    "id": "8e5cdb11",
-    "category": "safe",
-    "is_phish": false,
-    "brand": "n/a",
-    "from": "colleague@company.example",
-    "subject": "Password policy reminder",
-    "body": "As announced last month, passwords rotate quarterly. Use the portal you normally use; no action needed via email.",
-    "cues": [],
-    "premise_alignment": 2,
-    "difficulty": 2
-  },
-  {
-    "id": "230f10b1",
-    "category": "safe",
-    "is_phish": false,
-    "brand": "n/a",
-    "from": "colleague@company.example",
-    "subject": "Q4 planning notes",
-    "body": "Notes from today's planning meeting are in the shared drive. Let me know if I missed anything.",
-    "cues": [],
-    "premise_alignment": 2,
-    "difficulty": 3
-  },
-  {
-    "id": "e6e357d4",
-    "category": "safe",
-    "is_phish": false,
-    "brand": "n/a",
-    "from": "colleague@company.example",
-    "subject": "Q4 planning notes",
-    "body": "Notes from today's planning meeting are in the shared drive. Let me know if I missed anything.",
-    "cues": [],
-    "premise_alignment": 5,
-    "difficulty": 1
-  },
-  {
-    "id": "ab5ee4c4",
-    "category": "safe",
-    "is_phish": false,
-    "brand": "n/a",
-    "from": "colleague@company.example",
-    "subject": "Password policy reminder",
-    "body": "As announced last month, passwords rotate quarterly. Use the portal you normally use; no action needed via email.",
-    "cues": [],
-    "premise_alignment": 3,
-    "difficulty": 2
-  },
-  {
-    "id": "d3f9e208",
-    "category": "safe",
-    "is_phish": false,
-    "brand": "n/a",
-    "from": "colleague@company.example",
-    "subject": "Password policy reminder",
-    "body": "As announced last month, passwords rotate quarterly. Use the portal you normally use; no action needed via email.",
-    "cues": [],
-    "premise_alignment": 3,
-    "difficulty": 1
-  },
-  {
-    "id": "9aad4e0c",
-    "category": "safe",
-    "is_phish": false,
-    "brand": "n/a",
-    "from": "colleague@company.example",
-    "subject": "Q4 planning notes",
-    "body": "Notes from today's planning meeting are in the shared drive. Let me know if I missed anything.",
-    "cues": [],
-    "premise_alignment": 2,
-    "difficulty": 5
-  },
-  {
-    "id": "9c1bb75c",
-    "category": "safe",
-    "is_phish": false,
-    "brand": "n/a",
-    "from": "colleague@company.example",
-    "subject": "Password policy reminder",
-    "body": "As announced last month, passwords rotate quarterly. Use the portal you normally use; no action needed via email.",
     "cues": [],
     "premise_alignment": 5,
     "difficulty": 3
